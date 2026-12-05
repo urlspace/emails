@@ -1,27 +1,8 @@
-# React Email Starter
+# url.space - emails
 
-A live preview right in your browser so you don't need to keep sending real emails during development.
+All the email templates used on the API.
 
-## Getting Started
+## Local development
 
-First, install the dependencies:
-
-```sh
-npm install
-# or
-yarn
-```
-
-Then, run the development server:
-
-```sh
-npm run dev
-# or
-yarn dev
-```
-
-Open [localhost:3000](http://localhost:3000) with your browser to see the result.
-
-## License
-
-MIT License
+1. `npm install`
+2. `npm run dev`
