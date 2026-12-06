@@ -10,3 +10,8 @@ Prerequisites:
 
 1. `npm install`
 2. `npm run dev`
+
+## Commands
+
+- `npm run dev` — preview templates in the browser
+- `npm run export` — export HTML and plain-text templates to `out/`
