@@ -14,7 +14,7 @@ export default function AdminNewUser({
 }: AdminNewUserProps) {
   return (
     <UrlsLayout>
-      <UrlsText>A new user verified their email on <strong style={{ fontWeight: 700 }}>url.space</strong>.</UrlsText>
+      <UrlsText>A new user activated their account on <strong style={{ fontWeight: 700 }}>url.space</strong>.</UrlsText>
       <UrlsDl
         items={[
           { term: "Username", value: Username },

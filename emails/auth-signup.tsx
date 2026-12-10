@@ -18,8 +18,8 @@ export default function AuthSignup({
   return (
     <UrlsLayout>
       <UrlsText>
-        Welcome to <strong style={{ fontWeight: 700 }}>url.space</strong>! Verify your email address
-        to get started. This link will expire in 24 hours.
+        Welcome to <strong style={{ fontWeight: 700 }}>url.space</strong>! Activate your account to
+        get started. The activation link expires in 24 hours.
       </UrlsText>
       <UrlsDl
         items={[
@@ -27,7 +27,7 @@ export default function AuthSignup({
           { term: "Email", value: <UrlsEmail email={Email} /> },
         ]}
       />
-      <UrlsButton href={Url}>Verify your email address</UrlsButton>
+      <UrlsButton href={Url}>Activate account</UrlsButton>
     </UrlsLayout>
   );
 }

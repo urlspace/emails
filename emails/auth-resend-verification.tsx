@@ -10,10 +10,11 @@ export default function AuthResendVerification({ Url = "{{.Url}}" }: AuthResendV
   return (
     <UrlsLayout>
       <UrlsText>
-        You requested a new verification link for your <strong style={{ fontWeight: 700 }}>url.space</strong> account. This link will expire in
-        24 hours.
+        You requested a new activation link for your{" "}
+        <strong style={{ fontWeight: 700 }}>url.space</strong> account. The activation link expires
+        in 24 hours.
       </UrlsText>
-      <UrlsButton href={Url}>Verify your email address</UrlsButton>
+      <UrlsButton href={Url}>Activate account</UrlsButton>
     </UrlsLayout>
   );
 }

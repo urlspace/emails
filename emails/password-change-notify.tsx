@@ -10,7 +10,7 @@ export default function PasswordChangeNotify() {
         out of all devices.
       </UrlsText>
       <UrlsText>
-        If you didn't make this change, contact us immediately at{" "}
+        If you didn't make this change, contact me immediately at{" "}
         <UrlsLink href="mailto:mail@url.space">mail@url.space</UrlsLink>.
       </UrlsText>
     </UrlsLayout>

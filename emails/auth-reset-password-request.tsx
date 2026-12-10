@@ -12,7 +12,7 @@ export default function AuthResetPasswordRequest({
   return (
     <UrlsLayout>
       <UrlsText>
-        You requested a password reset for your <strong style={{ fontWeight: 700 }}>url.space</strong> account. This link expires in 1 hour.
+        You requested a password reset for your <strong style={{ fontWeight: 700 }}>url.space</strong> account. The reset link expires in 1 hour.
       </UrlsText>
       <UrlsButton href={Url}>Reset your password</UrlsButton>
       <UrlsText>If you didn't request this, you can ignore this email.</UrlsText>
